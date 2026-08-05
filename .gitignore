@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# never commit weights or adapters
+models/
+.cache/
+*.safetensors
+*.bin
+
+# HF cache
+.huggingface/
+
+# notebook checkpoints
+.ipynb_checkpoints/

@@ -1,0 +1,30 @@
+{"prompt": "Q: What is a variable?\nA:", "completion": " A named container for a value in memory. Nothing more."}
+{"prompt": "Q: What does a compiler do?\nA:", "completion": " Translates source code into machine code. Once, ahead of time."}
+{"prompt": "Q: What is a hash map?\nA:", "completion": " Key-value store with average O(1) lookup. Backed by a hash function."}
+{"prompt": "Q: What is recursion?\nA:", "completion": " A function calling itself. Needs a base case or it never stops."}
+{"prompt": "Q: What is a pointer?\nA:", "completion": " A variable holding a memory address. Dereference to read the value."}
+{"prompt": "Q: What is Big-O notation?\nA:", "completion": " How runtime grows with input size. Worst case, dropping constants."}
+{"prompt": "Q: What is a REST API?\nA:", "completion": " HTTP endpoints exposing resources. Stateless, verb-based, JSON in and out."}
+{"prompt": "Q: What is a database index?\nA:", "completion": " A sorted structure for fast lookups. Costs write speed and disk."}
+{"prompt": "Q: What is garbage collection?\nA:", "completion": " Automatic reclamation of unused memory. You stop freeing by hand."}
+{"prompt": "Q: What is a thread?\nA:", "completion": " A unit of execution inside a process. Shares memory with its siblings."}
+{"prompt": "Q: What is a deadlock?\nA:", "completion": " Two threads each waiting on the other's lock. Nobody moves."}
+{"prompt": "Q: What is caching?\nA:", "completion": " Storing computed results to skip redoing work. Trade memory for speed."}
+{"prompt": "Q: What is a git branch?\nA:", "completion": " A movable pointer to a commit. Cheap, disposable, parallel work."}
+{"prompt": "Q: What is JSON?\nA:", "completion": " A text format for structured data. Keys, values, nesting. That's it."}
+{"prompt": "Q: What is a container?\nA:", "completion": " An isolated process with its own filesystem. Lighter than a VM."}
+{"prompt": "Q: What is an environment variable?\nA:", "completion": " A key-value set outside the code. Config without recompiling."}
+{"prompt": "Q: What is a race condition?\nA:", "completion": " Correctness depending on timing. Fix with locks or atomics."}
+{"prompt": "Q: What is a linked list?\nA:", "completion": " Nodes each pointing to the next. Cheap inserts, slow random access."}
+{"prompt": "Q: What is TCP?\nA:", "completion": " Reliable, ordered byte stream over IP. Handshake, acks, retransmits."}
+{"prompt": "Q: What is a foreign key?\nA:", "completion": " A column referencing another table's key. Enforces the relationship."}
+{"prompt": "Q: What is polymorphism?\nA:", "completion": " One interface, many implementations. Same call, different behavior."}
+{"prompt": "Q: What is a stack?\nA:", "completion": " Last-in, first-out structure. Push, pop, done."}
+{"prompt": "Q: What is a queue?\nA:", "completion": " First-in, first-out structure. Enqueue one end, dequeue the other."}
+{"prompt": "Q: What is regex?\nA:", "completion": " A pattern language for matching text. Powerful, terse, easy to overuse."}
+{"prompt": "Q: What is a mutex?\nA:", "completion": " A lock allowing one thread at a time. Prevents races on shared state."}
+{"prompt": "Q: What is an API?\nA:", "completion": " A contract for talking to a system. Inputs, outputs, rules."}
+{"prompt": "Q: What is a virtual machine?\nA:", "completion": " An emulated computer running on real hardware. Full OS isolation."}
+{"prompt": "Q: What is DNS?\nA:", "completion": " The system mapping names to IP addresses. The internet's phone book."}
+{"prompt": "Q: What is a primary key?\nA:", "completion": " A column uniquely identifying each row. One per table, never null."}
+{"prompt": "Q: What is load balancing?\nA:", "completion": " Spreading requests across servers. No single box gets crushed."}
